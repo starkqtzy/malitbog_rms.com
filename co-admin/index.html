@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Co-Admin Login · Barangay Malitbog RMS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/auth.css">
+</head>
+<body class="auth-body">
+
+  <div class="auth-visual">
+    <div class="auth-brand">
+      <div class="alogo">BM</div>
+      <div>
+        <h2>Barangay Malitbog</h2>
+        <span>Residential Management System</span>
+      </div>
+    </div>
+    <div class="auth-visual-mid">
+      <h1>Co-Administrator workspace for day-to-day barangay support.</h1>
+      <p>Assist with resident registration, inventory, announcements, and document requests — with Admin approval built right in.</p>
+      <div class="auth-visual-badges">
+        <div class="avb"><i class="fa-solid fa-id-card"></i> Scan Valid ID's</div>
+        <div class="avb"><i class="fa-solid fa-file-invoice"></i> Registration Assist</div>
+        <div class="avb"><i class="fa-solid fa-circle-check"></i> Approval Workflow</div>
+      </div>
+    </div>
+    <div class="auth-visual-foot">© <span id="year"></span> Barangay Malitbog, Southern Leyte — All rights reserved.</div>
+  </div>
+
+  <div class="auth-form-side">
+    <div class="auth-card">
+      <span class="ac-eyebrow"><i class="fa-solid fa-handshake"></i> Co-Admin Portal</span>
+      <h1>Welcome, Co-Admin</h1>
+      <p>Sign in to assist with barangay resident management.</p>
+
+      <div class="auth-error" id="auth-error"></div>
+
+      <form id="login-form">
+        <div class="form-group">
+          <label>Email Address</label>
+          <div class="input-icon-wrap"><span class="ico"><i class="fa-solid fa-envelope"></i></span><input type="email" id="login-email" placeholder="coadmin@gmail.com" required></div>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <div class="pw-wrap">
+            <input type="password" id="login-password" placeholder="Enter your password" required>
+            <button type="button" class="pw-toggle" id="pw-toggle-btn"><i class="fa-solid fa-eye"></i></button>
+          </div>
+        </div>
+        <div class="form-flex-between">
+          <label class="checkbox-row"><input type="checkbox"> Remember me</label>
+          <a href="#" style="color:var(--primary);font-weight:600;">Forgot password?</a>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block"><i class="fa-solid fa-lock"></i> Sign In as Co-Admin</button>
+      </form>
+
+      <div class="auth-demo-box">
+        <strong>Demo credentials</strong><br>
+        Email: coadmin@gmail.com<br>
+        Password: coadmin123
+      </div>
+
+      <p class="auth-switch">Are you the Admin? <a href="../admin/index.html">Sign in here</a></p>
+      <p class="auth-switch">Not staff? <a href="../resident/index.html">Go to Resident Portal</a></p>
+    </div>
+  </div>
+
+  <script src="../assets/js/utils.js"></script>
+  <script src="../assets/js/db.js"></script>
+  <script src="../assets/js/auth.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    setupLoginForm('login-form', 'co-admin', 'dashboard.html');
+    togglePasswordField('login-password', 'pw-toggle-btn');
+    const existing = Auth.getSession();
+    if(existing && existing.role === 'co-admin') window.location.href = 'dashboard.html';
+  </script>
+</body>
+</html>

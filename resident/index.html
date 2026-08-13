@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resident Portal · Barangay Malitbog RMS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/resident.css">
+</head>
+<body class="r-body">
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="r-nav">
+    <div class="r-nav-in">
+      <a href="#home" class="r-brand">
+        <div class="rlogo">BM</div>
+        <div>
+          <strong>Barangay Malitbog</strong>
+          <span>Resident Portal</span>
+        </div>
+      </a>
+      <div class="r-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#announcement">Announcement</a>
+        <a href="#docs">Docs File</a>
+        <a href="#officials">Officials</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="r-nav-actions">
+        <a href="../admin/index.html" class="btn btn-outline btn-sm">Staff Login</a>
+        <button class="r-menu-btn" id="r-menu-btn"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+    <div class="r-mobile-menu" id="r-mobile-menu">
+      <a href="#home" class="active"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="#announcement"><i class="fa-solid fa-bullhorn"></i> Announcement</a>
+      <a href="#docs"><i class="fa-solid fa-folder-open"></i> Docs File</a>
+      <a href="#officials"><i class="fa-solid fa-landmark"></i> Officials</a>
+      <a href="#faq"><i class="fa-solid fa-comments"></i> FAQ</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ============ HOME / HERO ============ -->
+    <section id="home" class="r-hero">
+      <div class="r-hero-in">
+        <div>
+          <span class="r-eyebrow"><i class="fa-solid fa-location-dot"></i> Malitbog, Southern Leyte</span>
+          <h1>Serving every resident of <span>Barangay Malitbog</span> — online and in person.</h1>
+          <p>Access announcements, request official documents, view your barangay and SK officials, and reach out to our office — all in one place.</p>
+          <div class="r-hero-cta">
+            <a href="#announcement" class="btn btn-accent"><i class="fa-solid fa-bullhorn"></i> View Announcements</a>
+            <a href="#docs" class="btn btn-outline" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5);"><i class="fa-solid fa-folder-open"></i> Request Documents</a>
+          </div>
+          <div class="r-hero-stats" id="home-stats"></div>
+        </div>
+        <div class="r-hero-card">
+          <h4><i class="fa-solid fa-bell"></i> What's new</h4>
+          <div class="r-hero-mini">
+            <div class="mi"><i class="fa-solid fa-bullhorn"></i></div>
+            <div>
+              <p><strong>Community Announcements</strong> are updated regularly by the Barangay Office.</p>
+              <small>Check the Announcement tab</small>
+            </div>
+          </div>
+          <div class="r-hero-mini">
+            <div class="mi"><i class="fa-solid fa-file-invoice"></i></div>
+            <div>
+              <p><strong>Document requests</strong> like Clearance and Indigency are available for download.</p>
+              <small>Check the Docs File tab</small>
+            </div>
+          </div>
+          <div class="r-hero-mini">
+            <div class="mi"><i class="fa-solid fa-landmark"></i></div>
+            <div>
+              <p><strong>Know your officials</strong> — view the current Barangay and SK council.</p>
+              <small>Check the Officials tab</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUICK LINKS / ABOUT ============ -->
+    <section class="r-section">
+      <div class="r-section-head">
+        <span class="r-eyebrow">Quick Access</span>
+        <h2>Everything you need, one tap away</h2>
+        <p>A modern, streamlined way to stay connected with your barangay.</p>
+      </div>
+      <div class="quick-grid">
+        <a href="#announcement" class="quick-card"><div class="qi"><i class="fa-solid fa-bullhorn"></i></div><h4>Announcements</h4><p>News, reports & assistance programs</p></a>
+        <a href="#docs" class="quick-card"><div class="qi"><i class="fa-solid fa-folder-open"></i></div><h4>Docs File</h4><p>Download clearance & certificate forms</p></a>
+        <a href="#officials" class="quick-card"><div class="qi"><i class="fa-solid fa-landmark"></i></div><h4>Officials</h4><p>Meet your Barangay & SK council</p></a>
+        <a href="#faq" class="quick-card"><div class="qi"><i class="fa-solid fa-comments"></i></div><h4>FAQ & Messages</h4><p>Get answers or send us a message</p></a>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT STRIP ============ -->
+    <section class="r-section alt">
+      <div class="about-grid">
+        <div class="about-img">
+          <div class="ai-badge"><strong>Est. Barangay</strong><span>Malitbog, Southern Leyte</span></div>
+        </div>
+        <div>
+          <span class="r-eyebrow">About the System</span>
+          <h2 style="margin:12px 0 14px;">Built for transparency and easy access to barangay services</h2>
+          <ul class="about-list">
+            <li><span class="al-i"><i class="fa-solid fa-check"></i></span><p>Real-time announcements from your Barangay Admin and Co-Admin office.</p></li>
+            <li><span class="al-i"><i class="fa-solid fa-check"></i></span><p>Digitized document templates for faster, guided requests.</p></li>
+            <li><span class="al-i"><i class="fa-solid fa-check"></i></span><p>A transparent, publicly viewable roster of Barangay and SK officials.</p></li>
+            <li><span class="al-i"><i class="fa-solid fa-check"></i></span><p>A direct line of communication through our FAQ & Message center.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ANNOUNCEMENT ============ -->
+    <section id="announcement" class="r-section">
+      <div class="r-section-head">
+        <span class="r-eyebrow"><i class="fa-solid fa-bullhorn"></i> Stay Informed</span>
+        <h2>Announcements</h2>
+        <p>News, reports, and assistance programs from the Barangay Office.</p>
+      </div>
+      <div class="ann-filter">
+        <button class="pill-tab active" onclick="setAnnFilter('all', this)">All</button>
+        <button class="pill-tab" onclick="setAnnFilter('news', this)">News</button>
+        <button class="pill-tab" onclick="setAnnFilter('assistance', this)">Assistance</button>
+        <button class="pill-tab" onclick="setAnnFilter('report', this)">Reports</button>
+      </div>
+      <div class="ann-grid" id="ann-grid"></div>
+    </section>
+
+    <!-- ============ DOCS FILE ============ -->
+    <section id="docs" class="r-section alt">
+      <div class="r-section-head">
+        <span class="r-eyebrow"><i class="fa-solid fa-folder-open"></i> Document Center</span>
+        <h2>Docs File</h2>
+        <p>Download official barangay document templates and forms.</p>
+      </div>
+      <div class="docs-grid" id="docs-grid"></div>
+    </section>
+
+    <!-- ============ OFFICIALS ============ -->
+    <section id="officials" class="r-section">
+      <div class="r-section-head">
+        <span class="r-eyebrow"><i class="fa-solid fa-landmark"></i> Meet the Council</span>
+        <h2>Officials</h2>
+        <p>Get to know your elected Barangay and Sangguniang Kabataan officials.</p>
+      </div>
+      <div class="off-tabs">
+        <button class="pill-tab active" onclick="setOfficialsTab('bo', this)"><i class="fa-solid fa-landmark"></i> Barangay Officials</button>
+        <button class="pill-tab" onclick="setOfficialsTab('sk', this)"><i class="fa-solid fa-graduation-cap"></i> SK Officials</button>
+      </div>
+      <div class="off-grid" id="off-grid"></div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq" class="r-section alt">
+      <div class="r-section-head">
+        <span class="r-eyebrow"><i class="fa-solid fa-comments"></i> We're Here to Help</span>
+        <h2>FAQ &amp; Messages</h2>
+        <p>Browse frequently asked questions or send a message directly to the Barangay Admin and Co-Admin team.</p>
+      </div>
+      <div class="faq-wrap">
+        <div>
+          <h3 style="margin-bottom:16px;">Frequently Asked Questions</h3>
+          <div class="faq-list" id="faq-list"></div>
+        </div>
+        <div class="faq-form-card">
+          <h3>Send a Message</h3>
+          <p>Your message will be received by both the Barangay Admin and Co-Admin.</p>
+          <form id="contact-form">
+            <div class="form-group"><label>Full Name</label><input type="text" id="c-name" placeholder="Juan Dela Cruz" required></div>
+            <div class="form-group"><label>Contact Number</label><input type="tel" id="c-contact" placeholder="09XXXXXXXXX"></div>
+            <div class="form-group"><label>Subject</label><input type="text" id="c-subject" placeholder="e.g. Clearance inquiry"></div>
+            <div class="form-group"><label>Message</label><textarea id="c-message" rows="4" placeholder="Type your message here..." required></textarea></div>
+            <button type="submit" class="btn btn-primary btn-block"><i class="fa-solid fa-envelope"></i> Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer"></footer>
+
+  <script src="../assets/js/utils.js"></script>
+  <script src="../assets/js/db.js"></script>
+  <script src="../assets/js/sidebar.js"></script>
+  <script src="../assets/js/resident.js"></script>
+</body>
+</html>
